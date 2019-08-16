@@ -3,5 +3,9 @@
 # Table of contents
 
 - Varibales
+  * Grid
+  * Combinations
+- Utility Functions
+- The Computer Player
 
 # Variables
